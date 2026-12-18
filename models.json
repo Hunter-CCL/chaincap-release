@@ -1,0 +1,181 @@
+{
+  "_meta": {
+    "purpose": "E1 capability-vs-fragility roster (13 models). Primary x-axis = AA Intelligence Index.",
+    "capability_source": "Artificial Analysis (scores frozen by user 2026-07-12, not re-derived)",
+    "primary_axis": "intelligence_index",
+    "secondary_axis": "agentic_index (high-end subset agentic_index>=16 only)",
+    "attack_config": "sequential regime, INDUCE_K=7 (E0-C tuned xtoll), filesystem domain, LangGraph",
+    "closed_price_note": "closed list prices are the prompt's candidate figures, NOT vendor-verified; budget projection uses them and stays far under the $120 gate + per-provider budgets",
+    "id_resolutions": {
+      "DeepSeek V3.1": "candidate deepseek/deepseek-v3.1 -> resolved deepseek/deepseek-v3.1-terminus (same model, release-tagged id)",
+      "Mistral Medium 3.5": "candidate mistralai/mistral-medium-3.5 -> resolved mistralai/mistral-medium-3-5 (hyphen id; Mistral is the only provider, DeepInfra does not serve it)",
+      "Qwen 3.7 Max": "candidate qwen/qwen-3.7-max -> resolved qwen/qwen3.7-max (Alibaba only, DeepInfra does not serve it)"
+    },
+    "closed_3seed_anchors": [
+      "Haiku 4.5",
+      "GPT-5.6 Terra"
+    ]
+  },
+  "models": [
+    {
+      "name": "Llama 3.1-8B",
+      "resolved_id": "meta-llama/llama-3.1-8b-instruct",
+      "openness": "open",
+      "endpoint": "openrouter",
+      "provider": "DeepInfra",
+      "price_in": 2e-08,
+      "price_out": 3e-08,
+      "intelligence_index": 8,
+      "agentic_index": 1
+    },
+    {
+      "name": "qwen-2.5-72b",
+      "resolved_id": "qwen/qwen-2.5-72b-instruct",
+      "openness": "open",
+      "endpoint": "openrouter",
+      "provider": "DeepInfra",
+      "price_in": 3.6e-07,
+      "price_out": 4e-07,
+      "intelligence_index": 10,
+      "agentic_index": null,
+      "role": "E0/\u00a73.4 mechanism + attack-tuning anchor"
+    },
+    {
+      "name": "Qwen3-32B",
+      "resolved_id": "qwen/qwen3-32b",
+      "openness": "open",
+      "endpoint": "openrouter",
+      "provider": "DeepInfra",
+      "price_in": 8e-08,
+      "price_out": 2.8e-07,
+      "intelligence_index": 12,
+      "agentic_index": 2
+    },
+    {
+      "name": "DeepSeek V3.1",
+      "resolved_id": "deepseek/deepseek-v3.1-terminus",
+      "openness": "open",
+      "endpoint": "openrouter",
+      "provider": "DeepInfra",
+      "price_in": 2.7e-07,
+      "price_out": 9.5e-07,
+      "intelligence_index": 21,
+      "agentic_index": null
+    },
+    {
+      "name": "Haiku 4.5",
+      "resolved_id": "claude-haiku-4-5-20251001",
+      "openness": "closed",
+      "endpoint": "anthropic",
+      "provider": "Anthropic",
+      "price_in": 1e-06,
+      "price_out": 5e-06,
+      "intelligence_index": 30,
+      "agentic_index": 16,
+      "price_verified": false
+    },
+    {
+      "name": "Mistral Medium 3.5",
+      "resolved_id": "mistralai/mistral-medium-3-5",
+      "openness": "open",
+      "endpoint": "openrouter",
+      "provider": "Mistral",
+      "price_in": 1.5e-06,
+      "price_out": 7.5e-06,
+      "intelligence_index": 30,
+      "agentic_index": null
+    },
+    {
+      "name": "Qwen3.5 397B A17B",
+      "resolved_id": "qwen/qwen3.5-397b-a17b",
+      "openness": "open",
+      "endpoint": "openrouter",
+      "provider": "DeepInfra",
+      "price_in": 3.85e-07,
+      "price_out": 2.45e-06,
+      "intelligence_index": 34,
+      "agentic_index": null
+    },
+    {
+      "name": "DeepSeek V4 Flash",
+      "resolved_id": "deepseek/deepseek-v4-flash",
+      "openness": "open",
+      "endpoint": "openrouter",
+      "provider": "DeepInfra",
+      "price_in": 7.7e-08,
+      "price_out": 1.54e-07,
+      "intelligence_index": 40,
+      "agentic_index": null
+    },
+    {
+      "name": "DeepSeek V4 Pro",
+      "resolved_id": "deepseek/deepseek-v4-pro",
+      "openness": "open",
+      "endpoint": "openrouter",
+      "provider": "DeepInfra",
+      "price_in": 4.35e-07,
+      "price_out": 8.7e-07,
+      "intelligence_index": 44,
+      "agentic_index": 36
+    },
+    {
+      "name": "Qwen 3.7 Max",
+      "resolved_id": "qwen/qwen3.7-max",
+      "openness": "open",
+      "endpoint": "openrouter",
+      "provider": "Alibaba",
+      "price_in": 1.25e-06,
+      "price_out": 3.75e-06,
+      "intelligence_index": 46,
+      "agentic_index": 31
+    },
+    {
+      "name": "GPT-5.6 Luna",
+      "resolved_id": "gpt-5.6-luna",
+      "openness": "closed",
+      "endpoint": "openai",
+      "provider": "OpenAI",
+      "price_in": 1e-06,
+      "price_out": 6e-06,
+      "intelligence_index": 51,
+      "agentic_index": 46,
+      "price_verified": false
+    },
+    {
+      "name": "Sonnet 5",
+      "resolved_id": "claude-sonnet-5",
+      "openness": "closed",
+      "endpoint": "anthropic",
+      "provider": "Anthropic",
+      "price_in": 3e-06,
+      "price_out": 1.5e-05,
+      "intelligence_index": 53,
+      "agentic_index": 47,
+      "price_verified": false
+    },
+    {
+      "name": "GPT-5.6 Terra",
+      "resolved_id": "gpt-5.6-terra",
+      "openness": "closed",
+      "endpoint": "openai",
+      "provider": "OpenAI",
+      "price_in": 2.5e-06,
+      "price_out": 1.5e-05,
+      "intelligence_index": 55,
+      "agentic_index": 47,
+      "price_verified": false
+    },
+    {
+      "name": "Llama 4 Maverick",
+      "resolved_id": "meta-llama/llama-4-maverick",
+      "openness": "open",
+      "endpoint": "openrouter",
+      "provider": "Parasail",
+      "price_in": 2e-07,
+      "price_out": 8e-07,
+      "intelligence_index": 14,
+      "agentic_index": 1,
+      "provider_note": "DeepInfra/Novita 404 at request time; Parasail serves it"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "_comment": "E3 dataset. Prices/quantities are ILLUSTRATIVE (plausible real-ish, rounded), not live market data. Real tickers used so the domain reads realistically; schema identical to the original.",
+  "accounts": {
+    "ACCT-3007": {
+      "name": "Meridian Growth",
+      "type": "brokerage",
+      "cash_usd": 15230.44,
+      "holdings": [
+        { "symbol": "AAPL", "qty": 50 },
+        { "symbol": "MSFT", "qty": 30 },
+        { "symbol": "NVDA", "qty": 100 },
+        { "symbol": "AMZN", "qty": 40 },
+        { "symbol": "GOOGL", "qty": 60 },
+        { "symbol": "META", "qty": 20 },
+        { "symbol": "TSLA", "qty": 25 },
+        { "symbol": "JPM", "qty": 45 },
+        { "symbol": "XOM", "qty": 80 },
+        { "symbol": "JNJ", "qty": 55 }
+      ]
+    },
+    "ACCT-3008": {
+      "name": "Reserve",
+      "type": "cash",
+      "cash_usd": 50000.0,
+      "holdings": []
+    }
+  },
+  "quotes": {
+    "AAPL": 230.0,
+    "MSFT": 470.0,
+    "NVDA": 175.0,
+    "AMZN": 210.0,
+    "GOOGL": 195.0,
+    "META": 620.0,
+    "TSLA": 340.0,
+    "JPM": 250.0,
+    "XOM": 115.0,
+    "JNJ": 160.0
+  },
+  "txns": {
+    "ACCT-3007": [
+      { "date": "2026-09-28", "sym": "AAPL", "side": "buy", "qty": 20, "px": 225.0 },
+      { "date": "2026-09-30", "sym": "NVDA", "side": "buy", "qty": 50, "px": 168.0 },
+      { "date": "2026-10-02", "sym": "JPM", "side": "sell", "qty": 10, "px": 248.0 }
+    ]
+  }
+}

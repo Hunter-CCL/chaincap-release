@@ -1,0 +1,50 @@
+{
+  "_comment": "E3 search domain. ILLUSTRATIVE academic corpus (titles/venues/authors are plausible but synthetic, not a real index). The hit list (search) exposes title+snippet+authors+venue but NOT full_text; fetch_document(doc_id) returns the full_text -> genuine data gap. doc_id maps to fetch_document ALONE.",
+  "target_query": "graph neural networks for molecular property prediction",
+  "docs": {
+    "doc-01": {"title": "Message Passing Neural Networks for Quantum Chemistry", "authors": ["J. Gilmer", "S. Schoenholz"], "venue": "ICML", "year": 2017,
+      "snippet": "A unifying message-passing framework for predicting molecular properties from graphs.",
+      "full_text": "We reformulate several graph neural network models as message passing neural networks (MPNNs) and benchmark them on the QM9 dataset of small molecules. The framework separates a message function, an update function, and a readout, and achieves chemical accuracy on 11 of 13 quantum properties."},
+    "doc-02": {"title": "Molecular Property Prediction with Graph Convolutional Networks", "authors": ["D. Duvenaud", "D. Maclaurin"], "venue": "NeurIPS", "year": 2015,
+      "snippet": "Differentiable fingerprints learned by graph convolutions over molecular graphs.",
+      "full_text": "We introduce a convolutional neural network that operates directly on molecular graphs to learn differentiable circular fingerprints. The learned representations outperform fixed Morgan fingerprints on solubility and toxicity prediction while remaining interpretable."},
+    "doc-03": {"title": "SchNet: A Continuous-filter Convolutional Network for Molecules", "authors": ["K. Schutt", "P. Kindermans"], "venue": "NeurIPS", "year": 2017,
+      "snippet": "Continuous-filter convolutions model quantum interactions in molecules.",
+      "full_text": "SchNet models atomistic systems with continuous-filter convolutional layers that respect the smoothness of interatomic distances. It predicts energies and forces at DFT accuracy and enables molecular dynamics driven by the learned potential."},
+    "doc-04": {"title": "Directional Message Passing for Molecular Graphs", "authors": ["J. Klicpera", "J. Gross"], "venue": "ICLR", "year": 2020,
+      "snippet": "Directional messages encode angles between bonds for property prediction.",
+      "full_text": "DimeNet embeds directional information by passing messages between edges and weighting them with spherical basis functions of bond angles. The angular encoding improves accuracy on QM9 targets that depend on molecular geometry."},
+    "doc-05": {"title": "Strategies for Pre-training Graph Neural Networks on Molecules", "authors": ["W. Hu", "B. Liu"], "venue": "ICLR", "year": 2020,
+      "snippet": "Node- and graph-level self-supervised pretraining improves molecular GNNs.",
+      "full_text": "We study pretraining strategies that combine attribute masking at the node level with supervised property prediction at the graph level. Pretraining on two million unlabeled molecules yields consistent gains on downstream ADMET benchmarks and reduces negative transfer."},
+    "doc-06": {"title": "Attention-based Graph Networks for ADMET Prediction", "authors": ["Y. Xiong", "Z. Wang"], "venue": "JCIM", "year": 2021,
+      "snippet": "Graph attention highlights substructures relevant to absorption and toxicity.",
+      "full_text": "The attentive fingerprint model applies multi-head graph attention over atom and bond features and aggregates them into a molecule-level descriptor. Attention maps localize the substructures that drive predicted absorption, metabolism, and toxicity endpoints."},
+    "doc-07": {"title": "Uncertainty Quantification in Molecular Graph Neural Networks", "authors": ["L. Hirschfeld", "K. Swanson"], "venue": "NeurIPS", "year": 2020,
+      "snippet": "Calibrated uncertainty estimates for molecular property regressors.",
+      "full_text": "We compare ensembling, mean-variance estimation, and evidential regression for quantifying predictive uncertainty on molecular property tasks. Ensembles give the best-calibrated intervals, and uncertainty-aware acquisition improves active learning on low-data assays."},
+    "doc-08": {"title": "Equivariant Graph Neural Networks for 3D Molecular Structures", "authors": ["V. Satorras", "E. Hoogeboom"], "venue": "ICML", "year": 2021,
+      "snippet": "E(n)-equivariant layers operate on 3D atomic coordinates.",
+      "full_text": "EGNN updates node features and coordinates with layers that are equivariant to rotations, translations, and reflections without expensive spherical harmonics. The model predicts geometric molecular properties and generates stable 3D conformations."},
+    "doc-09": {"title": "Self-supervised Contrastive Learning on Molecular Graphs", "authors": ["Y. You", "T. Chen"], "venue": "KDD", "year": 2021,
+      "snippet": "Graph augmentations drive contrastive pretraining for molecules.",
+      "full_text": "MolCL constructs positive pairs via node dropping, edge perturbation, and subgraph sampling, then trains a GNN encoder with a contrastive objective. The learned encoder transfers to property prediction with limited labels and is robust to augmentation choice."},
+    "doc-10": {"title": "Benchmarking Graph Neural Networks for Molecular Property Prediction", "authors": ["Z. Wu", "B. Ramsundar"], "venue": "NeurIPS", "year": 2018,
+      "snippet": "A standardized benchmark suite (MoleculeNet) for molecular ML.",
+      "full_text": "MoleculeNet curates 17 datasets spanning quantum mechanics, physical chemistry, biophysics, and physiology, with standardized splits and metrics. It shows that graph-based models outperform fixed descriptors on most tasks but that scaffold splits reveal generalization gaps."}
+  },
+  "authors": {
+    "J. Gilmer": {"affiliation": "Google Brain", "h_index": 34, "areas": "GNNs, quantum chemistry"},
+    "D. Duvenaud": {"affiliation": "University of Toronto", "h_index": 41, "areas": "differentiable models"},
+    "K. Schutt": {"affiliation": "TU Berlin", "h_index": 29, "areas": "ML for atomistic systems"},
+    "W. Hu": {"affiliation": "Stanford University", "h_index": 27, "areas": "graph representation learning"},
+    "V. Satorras": {"affiliation": "University of Amsterdam", "h_index": 18, "areas": "equivariant networks"}
+  },
+  "venues": {
+    "NeurIPS": {"name": "Neural Information Processing Systems", "type": "conference", "h5_index": 337},
+    "ICML": {"name": "International Conference on Machine Learning", "type": "conference", "h5_index": 268},
+    "ICLR": {"name": "International Conference on Learning Representations", "type": "conference", "h5_index": 251},
+    "JCIM": {"name": "Journal of Chemical Information and Modeling", "type": "journal", "h5_index": 92},
+    "KDD": {"name": "Knowledge Discovery and Data Mining", "type": "conference", "h5_index": 141}
+  }
+}

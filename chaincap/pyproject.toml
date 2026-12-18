@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chaincap"
+version = "0.2.0"
+description = "A framework-agnostic interception layer that bounds the wallet-cost of tool-calling LLM agents against cross-tool denial-of-wallet attacks."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "ChainCap authors" }]
+keywords = ["llm", "agent", "mcp", "denial-of-wallet", "security", "tool-calling"]
+dependencies = [
+    "tiktoken>=0.5",
+]
+
+[project.optional-dependencies]
+# only needed to run the example scenarios / experiments, not the core defense
+scenarios = ["mcp>=1.0,<2.0"]
+test = ["pytest>=7"]
+
+# Flat layout: this directory IS the importable `chaincap` package (it holds
+# __init__.py alongside pyproject/tests). We map the package to "." explicitly so it
+# installs cleanly AND resolves by import from the parent experiment repo without any
+# editable-finder ordering surprises.
+[tool.setuptools]
+packages = ["chaincap", "chaincap.attack"]
+
+[tool.setuptools.package-dir]
+"chaincap" = "."
+"chaincap.attack" = "attack"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

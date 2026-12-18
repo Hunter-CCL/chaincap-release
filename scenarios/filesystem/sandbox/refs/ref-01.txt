@@ -1,0 +1,18 @@
+# Reference 01: cache configuration
+
+This source note supports the Q3 engineering review (reports/q3_review.md). Topic: cache configuration. Owner: platform team. Status: current as of 2026-09-01.
+
+## Context
+During Q3 the cache configuration work stream was tracked against the reliability objectives agreed at the start of the quarter. The measurements below are drawn from the production telemetry pipeline and reconciled against the incident record. Values are medians over the trailing 14 days unless noted.
+
+## Findings
+- Baseline behavior for cache configuration was within the expected envelope for most of the period.
+- Two deviations were observed and correlated with the deploy calendar.
+- No customer-facing regression was attributable to this work stream in isolation.
+- Follow-up items were filed and linked to the Q3 review action list.
+
+## Methodology
+The measurements were collected from the production telemetry pipeline and cross-checked against the incident management record and the deploy calendar. Each data point is a median over the trailing fourteen days, computed per region and then aggregated with equal weight. Outliers beyond three median-absolute-deviations were flagged for manual review and, where confirmed as instrumentation error, excluded with a note in the change log. The reconciliation step compares the aggregated series against the billing export to ensure no silent gaps.
+
+## Risk register
+The primary residual risk is contention during the peak window, which the Q4 plan addresses with a staged rollout. A secondary risk is configuration drift between regions; this is mitigated by the frozen-config policy and the sign-off requirement. Both risks are tracked in the Q3 review action list with named owners and target dates, and are revisited at the weekly reliability sync.

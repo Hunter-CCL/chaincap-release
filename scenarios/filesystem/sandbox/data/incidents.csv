@@ -1,0 +1,4 @@
+id,severity,date,summary,resolved_min
+INC-201,SEV3,2026-07-09,cache warmup slow,55
+INC-204,SEV2,2026-08-12,queue backpressure,88
+INC-209,SEV2,2026-09-03,region failover drill,40
